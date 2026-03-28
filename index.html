@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Matrícula</title>
+</head>
+<body>
+    
+
+    <h1>Formulário de Matrícula</h1>
+    <form action="processar_matricula.php" method="post">
+        <label for="nome">Nome Completo:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="curso">Curso:</label><br>
+        <select id="curso" name="curso" required>
+            <option value="">Selecione um curso</option>
+            <option value="Introdução Espiritismo">Introdução ao Espiritismo</option>
+            <option value="Curso Básico de Espiritismo - Ano 1">Curso Básico de Espiritismo - Ano 1</option>
+            <option value="Curso Básico de Espiritismo - Ano 2">Curso Básico de Espiritismo - Ano 2</option>
+            <option value="Curso Aprendizes do Evangelho - Ano 1">Curso Aprendizes do Evangelho - Ano 1</option>
+            <option value="Curso Aprendizes do Evangelho - Ano 2">Curso Aprendizes do Evangelho - Ano 2</option>
+            <option value="Curso Educação Mediúnica - Ano 1">Curso Educação Mediúnica - Ano 1</option>
+            <option value="Curso Educação Mediúnica - Ano 2">Curso Educação Mediúnica - Ano 2</option>
+        </select><br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>
